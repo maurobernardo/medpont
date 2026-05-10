@@ -1,0 +1,10 @@
+# Excluir todas as farmácias
+sistemas/
+
+# Excluir node_modules de todo o projecto
+node_modules/
+**/node_modules/
+
+# Excluir ficheiros de ambiente
+.env
+**/.env
